@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Area De Circulo"/>
+        <attribute name="authors" value="Juan David"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-08 07:24:05 p.&#160;m."/>
+        <attribute name="created" value="SnVhbiBEYXZpZDtYWE1VVEFET1JYWDsyMDI2LTA0LTA4OzA3OjIwOjUzIHAuwqBtLjszNDA5"/>
+        <attribute name="edited" value="SnVhbiBEYXZpZDtYWE1VVEFET1JYWDsyMDI2LTA0LTA4OzA3OjI0OjA1IHAuwqBtLjsxOzM1MTg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Radio, Area" type="Real" array="False" size=""/>
+            <input variable="Radio"/>
+            <assign variable="Area" expression="pi*Radio^2"/>
+            <output expression="Area" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

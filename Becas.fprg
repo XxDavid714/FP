@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Becas"/>
+        <attribute name="authors" value="ep0027la"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-05-06 05:31:25 p.&#160;m."/>
+        <attribute name="created" value="ZXAwMDI3bGE7VkFMOzIwMjYtMDUtMDY7MDQ6NDI6MzQgcC7CoG0uOzI0NDQ="/>
+        <attribute name="edited" value="ZXAwMDI3bGE7VkFMOzIwMjYtMDUtMDY7MDU6MzE6MjUgcC7CoG0uOzE7MjU1MQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Edad, Beca" type="Integer" array="False" size=""/>
+            <declare name="Promedio" type="Real" array="False" size=""/>
+            <input variable="Edad"/>
+            <input variable="Promedio"/>
+            <if expression="Edad&gt;18">
+                <then>
+                    <if expression="Promedio&gt;=9">
+                        <then>
+                            <if expression="Promedio&gt;=8">
+                                <then>
+                                    <if expression="Promedio&gt;=6">
+                                        <then>
+                                            <output expression="&quot;Carta de invitacion&quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <assign variable="Beca" expression="100000"/>
+                                        </else>
+                                    </if>
+                                </then>
+                                <else>
+                                    <assign variable="Beca" expression="2000000"/>
+                                </else>
+                            </if>
+                        </then>
+                        <else>
+                            <assign variable="Beca" expression="3000000"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <if expression="Promedio&gt;=9">
+                        <then>
+                            <if expression="Promedio&gt;=7.5">
+                                <then>
+                                    <if expression="Promedio&gt;=6">
+                                        <then>
+                                            <output expression="&quot;Carta de invitacion&quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <assign variable="Beca" expression="500000"/>
+                                        </else>
+                                    </if>
+                                </then>
+                                <else>
+                                    <assign variable="Beca" expression="1000000"/>
+                                </else>
+                            </if>
+                        </then>
+                        <else>
+                            <assign variable="Beca" expression="2000000"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="Beca" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

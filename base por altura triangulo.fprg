@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="base por altura triangulo"/>
+        <attribute name="authors" value="Juan David"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-08 03:47:10 p.&#160;m."/>
+        <attribute name="created" value="SnVhbiBEYXZpZDtYWE1VVEFET1JYWDsyMDI2LTA0LTA4OzAzOjM0OjM4IHAuwqBtLjszNDEz"/>
+        <attribute name="edited" value="SnVhbiBEYXZpZDtYWE1VVEFET1JYWDsyMDI2LTA0LTA4OzAzOjQ3OjEwIHAuwqBtLjsxOzM1MTU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="base, altura, area" type="Real" array="False" size=""/>
+            <input variable="base"/>
+            <input variable="altura"/>
+            <assign variable="area" expression="(base*altura)/2"/>
+            <output expression="area" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

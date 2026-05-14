@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Trabajo de Promedio"/>
+        <attribute name="authors" value="Juan David"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-08 03:34:26 p.&#160;m."/>
+        <attribute name="created" value="SnVhbiBEYXZpZDtYWE1VVEFET1JYWDsyMDI2LTA0LTA4OzAzOjE2OjEyIHAuwqBtLjszNDA1"/>
+        <attribute name="edited" value="SnVhbiBEYXZpZDtYWE1VVEFET1JYWDsyMDI2LTA0LTA4OzAzOjM0OjI2IHAuwqBtLjsxOzM1MTg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nota1, nota2, nota3, nota4, promedio" type="Real" array="False" size=""/>
+            <input variable="nota1"/>
+            <input variable="nota2"/>
+            <input variable="nota3"/>
+            <input variable="nota4"/>
+            <assign variable="promedio" expression="(nota1+nota2+nota3+nota4)/4"/>
+            <output expression="promedio" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
